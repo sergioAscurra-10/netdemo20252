@@ -1,0 +1,53 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+
+<div class="form">
+    <form asp-action="CrearJugador" asp-controller="Home" method="post">
+        <h2>
+            Registrate como jugador de LOL
+        </h2>
+            <div class="form_datos">
+                <label for="">
+                    Nombre:
+                    <input type="text" placeholder="Ingresa tu nombre..." name="nombre">
+                </label>
+            </div>
+            <div class="form_datos">
+                <label for="">
+                    Edad
+                    <input type="number" placeholder="Ingresa tu edad" name="edad">
+                </label>
+            </div>
+            <div>
+                <label for="" class="form_datos">
+                    Tiempo de juego:
+                    <select name="tiempoJ" id="">
+                        <option value="Diario">Diario</option>
+                        <option value="Semanal">Semanal</option>
+                        <option value="Mensual">Mensual</option>                
+                    </select>
+                </label>
+            </div>
+            <div class="form_datos">
+                <label>
+                    Años de juego:
+                    <input type="number" placeholder="Ingresa el numero de años" name="añosJ">
+                </label>
+            </div>
+        <div class="buttom-container">
+            <button class="btn btn-1">ENVIAR</button>
+        </div>   
+    </form>
+</div>
+<div>
+    <p>
+        @ViewData["mensaje"]
+    </p>
+</div>
