@@ -1,108 +1,165 @@
-html {
-  font-size: 14px;
-}
-
-@media (min-width: 768px) {
   html {
-    font-size: 16px;
+    font-size: 14px;
   }
-}
 
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
+  @media (min-width: 768px) {
+    html {
+      font-size: 16px;
+    }
+  }
 
-html {
-  position: relative;
-  min-height: 100%;
-}
+  .btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+  }
 
-body {
-  margin-bottom: 60px;
-}
+  html {
+    position: relative;
+    min-height: 100%;
+  }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
-}
+  body {
+    margin-bottom: 60px;
+  }
 
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
-  text-align: start;
-}
+  .form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+    color: var(--bs-secondary-color);
+    text-align: end;
+  }
+
+  .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+    text-align: start;
+  }
 
 
-body {
+  body {
+      margin: 0;
+      font-family: Helvetica;
+      background-color: #48e9;
+      text-align: center;
+  }
+
+  .form {
+    box-sizing: border-box;
+  }
+
+  label, input, select, option, h1, p, h2 {
     margin: 0;
-    font-family: Helvetica;
-    background-color: #48e9;
-}
+    padding: 0;
+  }
 
-.form {
-  box-sizing: border-box;
-}
+  h2 {
+    padding: 10px 12px;
+    text-wrap: balance;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+  }
 
-label, input, select, option, h1, p, h2 {
-  margin: 0;
-  padding: 0;
-}
+  .container-movie {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+    align-items: center;
+  }
+  .container__selection {
+    min-width: 200px;
+    background-color: #444;
+    color: #fff;
+    align-items: center;
+    border-radius: 8px;
+    height: fit-content;
+  }
 
-h2 {
-  padding: 10px 12px;
-  text-wrap: balance;
-  text-align: center;
-  text-transform: uppercase;
-}
+  .list {
+    min-width: 400px;
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+  }
 
-form {
-  max-width: 500px;
-  background-color: #444;
-  color: #fff;
-  margin: auto;
-  margin-top: 30px;
-  align-items: center;
-  border-radius: 8px;
-}
+  .list-item {
+    background-color: #444;
+    color: #fff;
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 0 9px #000;
+  }
+  .form_datos {
+    padding: 10px 15px;
+  }
 
-.form_datos {
-  padding: 10px 15px;
-}
+  select {
+    width: 100%;
+    padding: 5px 15px;
+    margin-top: 6px;
+    border-radius: 7px;
+    background-color: transparent;
+    border: 1px solid #fff;
+    box-shadow: 1px 3px 4px #fff4;
+    color: #fff;
+  }
 
-input, select {
-  width: 100%;
-  padding: 5px 15px;
-  margin-top: 6px;
-  border-radius: 7px;
-  background-color: transparent;
-  border: 1px solid #fff;
-  box-shadow: 1px 3px 4px #fff4;
-}
+  label {
+    width: 100%;
+  }
 
-label {
-  width: 100%;
-}
 
-select {
-  color: #fff;
-}
+  option {
+    background-color: #333;
+  }
 
-option {
-  background-color: #333;
-}
+  .buttom-container {
+    display: flex;
+    justify-content: center;
+  }
 
-.buttom-container {
-  display: flex;
-  justify-content: center;
-}
+  .btn {
+    margin: 10px;
+    color: #fff;
+    border: 1px solid #fff;
+    letter-spacing: 3px;
+    border-radius: 8px;
+  }
 
-.btn {
-  margin: 10px;
-  color: #fff;
-  border: 1px solid #48e;
-  letter-spacing: 3px;
-  border-radius: 8px;
-}
+  .btn:hover {
+    border: 1px solid #48e;
+  }
+  p {
+    margin: 13px auto;
+    text-align: center;
+  }
 
-p {
-  margin: 13px auto;
-  text-align: center;
-}
+  .container-formu {
+    margin: auto;
+  }
+
+  .formulario {
+    margin: auto;
+    width: 40%;
+  }
+
+  .form-group {
+    display: flex;
+    align-items: center; 
+    gap: 10px;      
+    margin-bottom: 15px;
+  }
+
+  .form-group label {
+    flex-shrink: 0;  
+    text-align: center;
+  }
+
+  .form_form {
+    flex-grow: 1; 
+    width: auto; 
+    padding: 5px 15px;
+    margin-top: 6px;
+    border-radius: 7px;
+    background-color: transparent;
+    border: 1px solid #fff;
+    box-shadow: 1px 3px 4px #fff4;
+    color: #fff;
+  }

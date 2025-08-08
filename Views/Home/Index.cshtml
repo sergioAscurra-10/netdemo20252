@@ -1,4 +1,6 @@
-﻿@{
+﻿@model net.Models.categoria
+
+@{
     ViewData["Title"] = "Home Page";
 }
 
@@ -8,46 +10,69 @@
     <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
 </div>
 
-<div class="form">
-    <form asp-action="CrearJugador" asp-controller="Home" method="post">
-        <h2>
-            Registrate como jugador de LOL
-        </h2>
-            <div class="form_datos">
-                <label for="">
-                    Nombre:
-                    <input type="text" placeholder="Ingresa tu nombre..." name="nombre">
-                </label>
+<div class="container-movie">
+    <div class="container__selection">
+        <form asp-action="SeleccionarCategoria" asp-controller="Home" method="post">
+            <h2>
+                Selecciona una catergoria de películas:
+            </h2>
+                <div>
+                    <label for="categoriaP" class="form_datos">
+                        Categoria:
+                        <select name="categoriaP" id="">
+                            <option value="Comedia">Comedia</option>
+                            <option value="Accion">Acción</option>
+                            <option value="Drama">Drama</option>                
+                        </select>
+                    </label>
+                </div>
+            <div class="buttom-container">
+                <button class="btn btn-1">ENVIAR</button>
+            </div>   
+        </form>
+    </div>  
+    <div class="list">
+        @foreach (var pe in Model.peliculas)
+        {
+            <div class="list-item">
+                <h3>@pe.nombre</h3>
+                <p>@pe.descripcion</p>
+                <p>Año: @pe.añoE</p>
             </div>
-            <div class="form_datos">
-                <label for="">
-                    Edad
-                    <input type="number" placeholder="Ingresa tu edad" name="edad">
-                </label>
-            </div>
-            <div>
-                <label for="" class="form_datos">
-                    Tiempo de juego:
-                    <select name="tiempoJ" id="">
-                        <option value="Diario">Diario</option>
-                        <option value="Semanal">Semanal</option>
-                        <option value="Mensual">Mensual</option>                
-                    </select>
-                </label>
-            </div>
-            <div class="form_datos">
-                <label>
-                    Años de juego:
-                    <input type="number" placeholder="Ingresa el numero de años" name="añosJ">
-                </label>
-            </div>
-        <div class="buttom-container">
-            <button class="btn btn-1">ENVIAR</button>
-        </div>   
-    </form>
+        }
+    </div>
+    
 </div>
-<div>
-    <p>
-        @ViewData["mensaje"]
-    </p>
+
+<div class="container-formu"> 
+    <div class="formulario">
+        <form asp-action="AñadirPelicula" asp-controller="Home" method="post">
+            <h2>
+                Añade una película a la lista:
+            </h2>
+                <div class="form-group">
+                    <label for="nombre" >
+                        Nombre:
+                        <input type="text" name="nombre" required class="form_form"/>
+                    </label>
+                </div>
+                <div class="form-group">
+                    <label for="categoria" >
+                        Categoria:
+                        <input type="text" name="categoria" required  class="form_form"/>
+                    </label>
+                </div>
+                <div class="form-group">
+                    <label for="año" >
+                        Año:
+                        <input type="number" name="año" required class="form_form"/>
+                    </label>
+                </div>
+                <div class="buttom-container">
+                    <button type="submit" class="btn btn-1">AÑADIR PELÍCULA</button>
+                </div>  
+        </form>
+    </div>
+    
 </div>
+

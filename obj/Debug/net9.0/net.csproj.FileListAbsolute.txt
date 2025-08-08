@@ -91,6 +91,7 @@ C:\Users\sergi\OneDrive\Desktop\net\obj\Debug\net9.0\refint\net.dll
 C:\Users\sergi\OneDrive\Desktop\net\obj\Debug\net9.0\net.pdb
 C:\Users\sergi\OneDrive\Desktop\net\obj\Debug\net9.0\net.genruntimeconfig.cache
 C:\Users\sergi\OneDrive\Desktop\net\obj\Debug\net9.0\ref\net.dll
-C:\Users\sergi\OneDrive\Desktop\net\obj\Debug\net9.0\compressed\1dozhvslpw-88ut9ktuee.gz
-C:\Users\sergi\OneDrive\Desktop\net\obj\Debug\net9.0\compressed\3ggz1ya9wt-mpzmohcrlw.gz
-C:\Users\sergi\OneDrive\Desktop\net\obj\Debug\net9.0\compressed\yv8q63oz8a-mpzmohcrlw.gz
+C:\Users\sergi\OneDrive\Desktop\net\obj\Debug\net9.0\net.sourcelink.json
+C:\Users\sergi\OneDrive\Desktop\net\obj\Debug\net9.0\compressed\1dozhvslpw-p0mssjqpi5.gz
+C:\Users\sergi\OneDrive\Desktop\net\obj\Debug\net9.0\compressed\3ggz1ya9wt-3eagnyxw4b.gz
+C:\Users\sergi\OneDrive\Desktop\net\obj\Debug\net9.0\compressed\yv8q63oz8a-3eagnyxw4b.gz
